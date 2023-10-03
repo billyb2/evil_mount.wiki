@@ -1,18 +1,1 @@
-#+title: flyctl Developer Guide
-#+STARTUP: showall
-
-* Building + Testing
-
-To build =flyctl=, all you need to do is to run =make build= from the ~flyctl/~ directory. This will build a binary in the ~bin/~ directory. Alternatively, you can run =go build .=
-
-To run =flyctl=, you can run =go run .=, followed by whatever sub-command you want to run. So for example, to update a machine, you can run =go run . m update -a <app_name> <machine_id>=
-
-* TODO How Is The GraphQL Schema Generated
-
-* TODO Error Handling
-
-* TODO Read through https://flyio.discourse.team/t/criticism-from-using-the-fly-platform-to-deploy-an-apps-log-cluster/4055
-
-* TODO Add a list of good Go books
-
-#  LocalWords:  flyctl LocalWords GraphQL
+j
